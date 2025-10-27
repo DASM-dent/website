@@ -7,8 +7,10 @@ interface HomeProps {
 const Home: React.FC<HomeProps> = ({ userName }) => {
     return (
         <div>
-            <h2>Inicio</h2>
-            <p>Bienvenido, {userName}. Estamos creando una página.</p>
+            <h2>Bienvenido</h2>
+            <p>Tu cabello es tu corona {userName}, nosotros lo haremos brillar. ✨</p> <br />
+            <img src="./public/ppl.png" alt="Persona 1" width="700" height="400" />
+
         </div>
     );
 };

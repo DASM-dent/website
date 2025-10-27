@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Route, Routes, Navigate } from "react-router-d
 import Home from "./Home";
 import About from "./About";
 import Gallery from "./Gallery";
-import Login from "./login";
+import Login from "./Login";
 import Navbar from "./Navbar";
 import "./styles.css";
 
